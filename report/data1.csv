@@ -1,0 +1,6 @@
+Fruit,Quantity,Price,Color,Origin,ImportDate,ExpiredDate
+Apple,245,1.25,Red,United States,2026-05-01,2026-05-20
+Banana,512,0.75,Yellow,Philippines,2026-05-02,2026-05-18
+Mango,87,2.50,Orange,Mexico,2026-05-03,2026-05-25
+Blueberry,630,4.99,Purple,Canada,2026-05-04,2026-05-21
+Strawberry,410,3.20,Red,Spain,2026-05-05,2026-05-16

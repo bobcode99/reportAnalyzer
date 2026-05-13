@@ -1,0 +1,8 @@
+{
+  "name": "report-analyzer",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ]
+}

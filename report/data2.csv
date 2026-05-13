@@ -1,0 +1,11 @@
+Fruit,Quantity,Price,Color,Origin,ImportDate,ExpiredDate
+Apple,320,1.50,Green,Canada,2026-05-01,2026-05-20
+Banana,450,0.85,Green,Ecuador,2026-05-02,2026-05-18
+Orange,280,1.75,Orange,Brazil,2026-05-03,2026-05-25
+Grape,195,3.50,Purple,Italy,2026-05-04,2026-05-30
+Strawberry,520,2.75,Pink,Chile,2026-05-05,2026-05-15
+Mango,150,2.25,Yellow,India,2026-05-06,2026-05-28
+Peach,230,2.10,Peach,United States,2026-05-07,2026-05-22
+Pineapple,110,3.99,Yellow,Costa Rica,2026-05-08,2026-05-26
+Watermelon,75,5.50,Green,Thailand,2026-05-09,2026-05-31
+Cherry,380,4.25,Dark Red,Turkey,2026-05-10,2026-05-19
